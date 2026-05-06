@@ -1,30 +1,101 @@
 {
   "expo": {
-    "name": "game-2048",
+    "name": "2048 Puzzle",
     "slug": "game-2048",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "game2048",
     "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.game2048.puzzle",
+      "infoPlist": {
+        "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized ads to you.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0F0F1A"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "package": "com.game2048.puzzle"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-4536210339227120~7515064522",
+          "iosAppId": "ca-app-pub-4536210339227120~7515064522",
+          "userTrackingUsageDescription": "This identifier will be used to deliver personalized ads to you.",
+          "skAdNetworkIdentifiers": [
+            "cstr6suwn9.skadnetwork",
+            "4fzdc2evr5.skadnetwork",
+            "2fnua5tdw4.skadnetwork",
+            "ydx93a7ass.skadnetwork",
+            "5a6flpkh64.skadnetwork",
+            "p78axxw29g.skadnetwork",
+            "v72qych5uu.skadnetwork",
+            "c6k4g5qg8m.skadnetwork",
+            "s39g8k73mm.skadnetwork",
+            "3qy4746246.skadnetwork",
+            "3sh42y64q3.skadnetwork",
+            "f38h382jlk.skadnetwork",
+            "hs6bdukanm.skadnetwork",
+            "prcb7njmu6.skadnetwork",
+            "v4nxqhlyqp.skadnetwork",
+            "wzmmz9fp6w.skadnetwork",
+            "yclnxrl5pm.skadnetwork",
+            "t38b2kh725.skadnetwork",
+            "7ug5zh24hu.skadnetwork",
+            "9rd848q2sf.skadnetwork",
+            "n6fk4nfna4.skadnetwork",
+            "kbd757ywx3.skadnetwork",
+            "9t245vhmpl.skadnetwork",
+            "4468km3ulz.skadnetwork",
+            "2u9pt9hc89.skadnetwork",
+            "8s468mfl3y.skadnetwork",
+            "av6w8kgt66.skadnetwork",
+            "klf5c3l5u5.skadnetwork",
+            "pp6x8wp8jd.skadnetwork",
+            "7rz58n8ntl.skadnetwork",
+            "ejvt5qm6cy.skadnetwork",
+            "zed47cycst.skadnetwork",
+            "523jb4mzlk.skadnetwork",
+            "97r2b4674c.skadnetwork",
+            "n9x9vp33as.skadnetwork",
+            "3rd42ekr43.skadnetwork",
+            "ludvb6z3bs.skadnetwork",
+            "cp8zw746q7.skadnetwork",
+            "3qcr597p9d.skadnetwork",
+            "44jx6755aq.skadnetwork",
+            "488r3q3dtq.skadnetwork",
+            "4w7y6s5ca2.skadnetwork",
+            "578prtvx9j.skadnetwork",
+            "5lm9lj6jb7.skadnetwork"
+          ]
+        }
+      ],
+      "expo-tracking-transparency"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e83b8d7a-1714-49a4-b360-7b293bc4df8a"
+      }
+    },
+    "react-native-google-mobile-ads": {
+      "android_app_id": "ca-app-pub-4536210339227120~7515064522",
+      "ios_app_id": "ca-app-pub-4536210339227120~7515064522"
     }
   }
 }

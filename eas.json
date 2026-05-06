@@ -1,0 +1,26 @@
+{
+  "cli": {
+    "version": ">= 12.1.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6766232340",
+        "appleId": "purvidesign91@gmail.com"
+      }
+    }
+  }
+}
